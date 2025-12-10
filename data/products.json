@@ -1,0 +1,74 @@
+[
+    {
+        "id": 1,
+        "name": "Baume Lèvres Miel",
+        "description": "Baume Lèvres Miel",
+        "price": "45dt",
+        "image": "/assets/5.png",
+        "tag": "Bestseller"
+    },
+    {
+        "id": 2,
+        "name": "Sérum Vitamine C ",
+        "description": "Sérum Vitamine C",
+        "price": "35dt",
+        "image": "/assets/2.png",
+        "tag": "Nouveau"
+    },
+    {
+        "id": 3,
+        "name": "Sérum Anti acnés",
+        "description": "Sérum Anti acnés",
+        "price": "30dt",
+        "image": "/assets/3.png",
+        "tag": "Favori"
+    },
+    {
+        "id": 4,
+        "name": "Mousse Nettoyante",
+        "description": "Mousse Nettoyante",
+        "price": "50dt",
+        "image": "/assets/4.png",
+        "tag": "Nouveau"
+    },
+    {
+        "id": 5,
+        "name": "Crème hydratante",
+        "description": "Crème hydratante",
+        "price": "30dt",
+        "image": "/assets/5.png",
+        "tag": "Soin"
+    },
+    {
+        "id": 6,
+        "name": "Huile de Lentisque",
+        "description": "Huile de Lentisque",
+        "price": "20dt",
+        "image": "/assets/6.png",
+        "tag": "Quotidien"
+    },
+    {
+        "id": 7,
+        "name": "Soin Contour des yeux",
+        "description": "Soin Contour des yeux",
+        "price": "21dt",
+        "image": "/assets/7.png",
+        "tag": "Naturel"
+    },
+    {
+        "id": 8,
+        "name": "Crème Éclat Rose",
+        "description": "Crème Éclat Rose",
+        "price": "41dt",
+        "image": "/assets/8.png",
+        "tag": "Nettoyant"
+    },
+    {
+        "id": 9,
+        "name": "Crème Arvea",
+        "description": "Crème Arvea",
+        "price": "36dt",
+        "image": "/assets/9.png",
+        "tag": "Soin"
+    }
+]
